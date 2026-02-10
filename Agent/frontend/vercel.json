@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/agent/:path*",
+            "destination": "https://your-render-backend-url.onrender.com/agent/:path*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}

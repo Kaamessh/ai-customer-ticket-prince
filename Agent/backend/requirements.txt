@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+gunicorn
+sqlalchemy
+python-dotenv
+asyncpg
+greenlet
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+aiosqlite
+httpx
+
